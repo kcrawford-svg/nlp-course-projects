@@ -2,7 +2,7 @@
 
 
 A Python implementation of an unigram/bigram/trigram **Statistical Language Model (SLM)**  
-for the Introduction to Natural Language Processing course.
+
 
 
 ## Features
